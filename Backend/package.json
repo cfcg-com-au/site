@@ -1,0 +1,54 @@
+{
+
+  "name": "backend",
+
+  "version": "1.0.0",
+
+  "description": "The first full stack development test for CFCG",
+
+  "homepage": "https://github.com/cfcg-com-au/site#readme",
+
+  "bugs": {
+
+    "url": "https://github.com/cfcg-com-au/site/issues"
+
+  },
+
+  "repository": {
+
+    "type": "git",
+
+    "url": "git+https://github.com/cfcg-com-au/site.git"
+
+  },
+
+  "license": "ISC",
+
+  "author": "S.R",
+
+  "type": "module",
+
+  "main": "./Backend/src/index.js",
+
+  "scripts": {
+
+    "start": "node src/index.js",
+
+    "dev": "nodemon src/index.js"
+
+  },
+
+  "dependencies": {
+
+    "dotenv": "^18.0.10",
+
+    "express": "^5.3.0",
+
+    "mongoose": "^9.13.5",
+
+    "nodemon": "^3.1.11"
+
+  }
+
+}
+
