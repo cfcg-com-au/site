@@ -6,11 +6,11 @@
 
   "description": "The first full stack development test for CFCG",
 
-  "homepage": "https://github.com/cfcg-com-au/site#readme",
+  "homepage": "https://github.com/cfcg-com-au/site-backend-test",
 
   "bugs": {
 
-    "url": "https://github.com/cfcg-com-au/site/issues"
+    "url": "https://github.com/cfcg-com-au/site-backend-test/issues"
 
   },
 
@@ -18,7 +18,7 @@
 
     "type": "git",
 
-    "url": "git+https://github.com/cfcg-com-au/site/tree/test-branch.git"
+    "url": "git+https://github.com/cfcg-com-au/site-backend-test.git"
 
   },
 
