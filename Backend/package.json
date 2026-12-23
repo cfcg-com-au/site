@@ -18,7 +18,7 @@
 
     "type": "git",
 
-    "url": "git+https://github.com/cfcg-com-au/site.git"
+    "url": "git+https://github.com/cfcg-com-au/site/tree/test-branch.git"
 
   },
 
